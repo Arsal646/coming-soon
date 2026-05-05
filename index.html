@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coming Soon</title>
+    <meta
+      name="description"
+      content="A simple coming soon page with a live countdown."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="hero">
+      <div class="hero__glow hero__glow--left"></div>
+      <div class="hero__glow hero__glow--right"></div>
+
+      <section class="card">
+        <p class="eyebrow">A fresh launch is on the way</p>
+        <h1>Something thoughtful is taking shape.</h1>
+        <p class="lede">
+          We are building a cleaner, sharper experience. The site will be live
+          soon, and the countdown has already started.
+        </p>
+
+        <div class="countdown" aria-label="Countdown to launch">
+          <div class="countdown__item">
+            <span id="days">00</span>
+            <small>Days</small>
+          </div>
+          <div class="countdown__item">
+            <span id="hours">00</span>
+            <small>Hours</small>
+          </div>
+          <div class="countdown__item">
+            <span id="minutes">00</span>
+            <small>Minutes</small>
+          </div>
+          <div class="countdown__item">
+            <span id="seconds">00</span>
+            <small>Seconds</small>
+          </div>
+        </div>
+
+        <div class="status">
+          <span class="status__dot"></span>
+          <p id="status-text">Designing the final details.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
